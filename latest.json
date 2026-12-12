@@ -1,10 +1,10 @@
 {
   "stable": {
-    "version": "1.0.2",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.2/RS-Desktop-Runner-Setup-1.0.2.exe",
-    "sha256": "cd086163a71ac0fdfd531b8a5b283cb34904517dc3438120e1a2fb19365a6cdb",
-    "size": 78881006,
-    "notes": "## RS Desktop Runner 1.0.2\n\n- Apps Script apps: choose how often they sync with the Google Sheet (1, 2, 5, 10, 15, 30 or 60 minutes, or only when you press Sync now) from the app menu, Sync settings\n- The app card shows the sync interval next to the last sync time",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.2"
+    "version": "1.0.3",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.3/RS-Desktop-Runner-Setup-1.0.3.exe",
+    "sha256": "2477e74b124adf164b8988ca76f499b310084f555175533bfe4bc6a99c1aec71",
+    "size": 78877089,
+    "notes": "## RS Desktop Runner 1.0.3\n\n- Smaller updates: from the next version on, updates download only the files that changed (a few MB) instead of the whole setup\n- Automatic rollback keeps working with the smaller updates",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.3"
   }
 }
