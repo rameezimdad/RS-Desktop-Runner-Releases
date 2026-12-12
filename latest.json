@@ -1,20 +1,20 @@
 {
   "stable": {
-    "version": "1.0.5",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.5/RS-Desktop-Runner-Setup-1.0.5.exe",
-    "sha256": "07476c2fee19a6fae707d3f1bd0962b39caa711573c5489f2e777e44785657ab",
-    "size": 78877857,
-    "notes": "## RS Desktop Runner 1.0.5\n\n- Remove app now also clears the app's saved logins and settings inside RS Desktop Runner\n- Remove retries when Windows still holds a file for a moment, instead of stopping halfway\n- Apps Script apps: the Remove screen says that the local copy of the Sheet data goes, and that the Google Sheet online is not touched",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.5",
+    "version": "1.0.6",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.6/RS-Desktop-Runner-Setup-1.0.6.exe",
+    "sha256": "cef91b7695d0f463d79702053b181e5f18c906152f130169c5fa52273f2cf797",
+    "size": 78883557,
+    "notes": "## RS Desktop Runner 1.0.6\n\n- Remove app screen lists everything that is deleted, including saved logins and settings\n- Apps Script apps: it says the local copy of the Sheet data goes, and that the Google Sheet online is not touched",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.6",
     "patch": {
-      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.5/RS-Desktop-Runner-Patch-1.0.4-to-1.0.5.exe",
-      "sha256": "2a4c21d6100221f795d6365af86932e70e1e7560cfb476c61cc7e6ba0cec293e",
-      "size": 2286825,
-      "from": "1.0.4",
+      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.6/RS-Desktop-Runner-Patch-1.0.5-to-1.0.6.exe",
+      "sha256": "6cba1bffd3f47421dac2cb098a09e4122381240821a01012aa573572df970e60",
+      "size": 2313989,
+      "from": "1.0.5",
       "revert": {
-        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.5/RS-Desktop-Runner-Revert-1.0.5-to-1.0.4.exe",
-        "sha256": "7836502bbff3187fb113fdcbae67b7fe62a624064a6984b34db91cca8f7e70b2",
-        "size": 2285758
+        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.6/RS-Desktop-Runner-Revert-1.0.6-to-1.0.5.exe",
+        "sha256": "595d65489961614607a6d419fd428f3c7ff5a28520743eaa44b9a9afe92e1bf2",
+        "size": 2313833
       }
     }
   }
