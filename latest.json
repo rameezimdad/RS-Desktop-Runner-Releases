@@ -1,10 +1,10 @@
 {
   "stable": {
-    "version": "1.0.0",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.0/RS-Desktop-Runner-Setup-1.0.0.exe",
-    "sha256": "a1cb43f4b3ccc25572f4f4a4b420948cf7c8c4443db37880b1f010377d819216",
-    "size": 78869813,
-    "notes": "### RS Desktop Runner 1.0\n- Run PHP / MySQL apps and Google Sheets (Apps Script) apps on your own Windows PC, with or without internet.\n- Add an app from its ZIP, its files or its folder. The web server, database and first admin login are set up for you.\n- Google Sheets apps keep a copy of the Sheet on this PC and sync it when the internet is back.\n- Daily backups, each one checked after it is made, with an optional extra copy on a USB drive or cloud folder.\n- Performance mode, a speed report, per-app desktop shortcuts, start with Windows, full screen and direct receipt printing.\n- Updates download in the background and show their progress. Free runs 1 app; Unlimited is $2.99 once, for life.",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.0"
+    "version": "1.0.1",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.1/RS-Desktop-Runner-Setup-1.0.1.exe",
+    "sha256": "1234e91b668dd7b0ae172791a76b3c6839a0db90f54684559d2a89f88569c6cc",
+    "size": 78874953,
+    "notes": "## RS Desktop Runner 1.0.1\n\n- Apps Script install: when copying data from the Google Sheet fails, the screen now shows the real reason instead of \"Invalid JSON primitive\"",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.1"
   }
 }
