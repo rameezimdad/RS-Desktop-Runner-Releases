@@ -1,10 +1,21 @@
 {
   "stable": {
-    "version": "1.0.3",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.3/RS-Desktop-Runner-Setup-1.0.3.exe",
-    "sha256": "2477e74b124adf164b8988ca76f499b310084f555175533bfe4bc6a99c1aec71",
-    "size": 78877089,
-    "notes": "## RS Desktop Runner 1.0.3\n\n- Smaller updates: from the next version on, updates download only the files that changed (a few MB) instead of the whole setup\n- Automatic rollback keeps working with the smaller updates",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.3"
+    "version": "1.0.4",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.4/RS-Desktop-Runner-Setup-1.0.4.exe",
+    "sha256": "6b01951970e0b74d35f50cf8f3016e08c9105aca0c1deac589d9478c3d19e5cc",
+    "size": 78880514,
+    "notes": "## RS Desktop Runner 1.0.4\n\n- Apps Script install: fixed \"Could not copy the data from the Google Sheet: offline\" right after the engine starts\n- Sync now on a closed app no longer says offline when the internet is on",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.4",
+    "patch": {
+      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.4/RS-Desktop-Runner-Patch-1.0.3-to-1.0.4.exe",
+      "sha256": "a7751698d0b16ec7637a01fa25e1e08dcd3aea2b221467ed025a57cf6973936c",
+      "size": 2291966,
+      "from": "1.0.3",
+      "revert": {
+        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.4/RS-Desktop-Runner-Revert-1.0.4-to-1.0.3.exe",
+        "sha256": "765fdc506826127380c3ce70866abcc5be9126f9786e4edc9bb2d851a56838fa",
+        "size": 2291801
+      }
+    }
   }
 }
