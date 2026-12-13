@@ -1,20 +1,20 @@
 {
   "stable": {
-    "version": "1.0.14",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.14/RS-Desktop-Runner-Setup-1.0.14.exe",
-    "sha256": "a3dbf2c3e5b2406de1593fad16ba9dd9bf5eefd78e12b4ce9609b3fbe6704796",
-    "size": 78887072,
-    "notes": "- The payment window now opens centred over the runner.\n- Machine code page: the licence key box fits small windows, and the folded menu stays tidy.",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.14",
+    "version": "1.0.15",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.15/RS-Desktop-Runner-Setup-1.0.15.exe",
+    "sha256": "27aca6af0d5cf104fb0803fb085b074bf38669a0b99c67afc1da63b9d0599474",
+    "size": 78896978,
+    "notes": "- Plans & Licence now shows this PC's machine code at the top, with Copy and Send on WhatsApp, and \"Activate with a key\" right below it.\n- The separate Machine code page is gone from the menu. The code and its Copy button stay at the bottom of the sidebar.\n- If your licence is removed or cancelled, the runner notices within about 2 minutes (or at once when you press Check my plan). It tells you plainly, for example \"Licence key not found\", and switches to the Free plan. Your apps and data stay safe.\n- The machine code at the bottom of the sidebar now shows in full.",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.15",
     "patch": {
-      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.14/RS-Desktop-Runner-Patch-1.0.13-to-1.0.14.exe",
-      "sha256": "9ef854986249af3b16d2a1aa79a02adda77313fa129d16a5aae412e79486caca",
-      "size": 2315575,
-      "from": "1.0.13",
+      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.15/RS-Desktop-Runner-Patch-1.0.14-to-1.0.15.exe",
+      "sha256": "832d25b1a214273c493f36072599c05fa37eebabc1ffbde1472c2de679cebd00",
+      "size": 2346551,
+      "from": "1.0.14",
       "revert": {
-        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.14/RS-Desktop-Runner-Revert-1.0.14-to-1.0.13.exe",
-        "sha256": "a93a153db7694be6482763e3024e5aba39d9a7fac465d34ff7e786daf53f8b02",
-        "size": 2315520
+        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.15/RS-Desktop-Runner-Revert-1.0.15-to-1.0.14.exe",
+        "sha256": "94d602522cfe64771339fd0cd9c58ab28680cf608d2e448166a788463613190d",
+        "size": 2346013
       }
     }
   }
