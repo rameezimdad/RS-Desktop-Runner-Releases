@@ -1,21 +1,10 @@
 {
   "stable": {
-    "version": "1.0.16",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.16/RS-Desktop-Runner-Setup-1.0.16.exe",
-    "sha256": "b5b188fbd08509aadd902cf90e8dc883a160b114d3fbdb2476340e35ab0b3d44",
-    "size": 78895478,
-    "notes": "## What's new in 1.0.16\n\n- **Plans & Licence is simpler.** One \"This PC\" card shows your machine code with Copy and WhatsApp buttons, and the licence key box right under it. Below it: your plan, and one Unlimited card if you want to upgrade.\n- **Help is simpler.** One big WhatsApp button, then common questions and support.\n- **About page removed.** Version and updates stay on the Help page.\n- **Appearance settings use the full width.**\n- **Payment window:** Raast for Pakistan, Apple Pay opens on top, and all payment buttons look the same.",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.16",
-    "patch": {
-      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.16/RS-Desktop-Runner-Patch-1.0.15-to-1.0.16.exe",
-      "sha256": "0a6be7abde621a7cd87c22792afb6ff6627eaede42f7174fcd8baf162a68a920",
-      "size": 2345645,
-      "from": "1.0.15",
-      "revert": {
-        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.16/RS-Desktop-Runner-Revert-1.0.16-to-1.0.15.exe",
-        "sha256": "1d1eb32196fe9ddf7c63756915d6014ed6385d5c01b6f88b9d005b226d624d81",
-        "size": 2346552
-      }
-    }
+    "version": "1.0.17",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.17/RS-Desktop-Runner-Setup-1.0.17.exe",
+    "sha256": "9abdd70ec509678af7822d088d36e2fccf8975c852328b684618bdf8e40f6e5d",
+    "size": 78921926,
+    "notes": "## What is new in 1.0.17\n\n- Updates install by themselves: when a new version is ready, the runner restarts into it after a 60 second notice (open app windows are never interrupted)\n- Updates are checked every hour and as soon as the internet comes back\n- Share an app on Wi-Fi: phones and other PCs on the same network open it from a link or QR code (Unlimited plan)\n- New Add an app page with drag and drop, and the same page when no app is installed yet\n- New Plans page and a separate Licence page with your machine code, activation date and plan details\n- The App Store opens inside the runner like a real store, app pages included, and works offline from its saved copy\n- One clean sidebar that folds to icons or hides completely\n- One simple plan: Unlimited, $4.99 once",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.17"
   }
 }
