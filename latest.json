@@ -1,20 +1,20 @@
 {
   "stable": {
-    "version": "1.0.9",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.9/RS-Desktop-Runner-Setup-1.0.9.exe",
-    "sha256": "9d3b92b13f096e286d31643f8e6c5922dc55ce944aa5e113592c7da20626426c",
-    "size": 78878447,
-    "notes": "## RS Desktop Runner 1.0.9\n\n- Apps Script apps now install only when they were converted by Rameez Scripts. Your own changes to a converted app keep working.\n- An app that was not converted by us shows a WhatsApp button so we can convert it for you.\n- Adding an Apps Script app by its files now takes the whole app folder, including its app.dat file.",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.9",
+    "version": "1.0.10",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.10/RS-Desktop-Runner-Setup-1.0.10.exe",
+    "sha256": "de8dd8a2980ee55d68471d53f9c2167a9e5ce2cc3bd390c57e47adb2d05f5f75",
+    "size": 78880833,
+    "notes": "## RS Desktop Runner 1.0.10\n\n- Settings \u203a Appearance: pick from 10 colour themes, a coloured sidebar, and a Reset to start fresh.\n- Add an app is clearer: your plan and apps in use, a drop area, the best choice for Apps Script, and quick links to the App Store and to WhatsApp.\n- App cards show how often an Apps Script app syncs on its own line, so it no longer gets cut on small windows.",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.10",
     "patch": {
-      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.9/RS-Desktop-Runner-Patch-1.0.8-to-1.0.9.exe",
-      "sha256": "05eac8603c270a7597d0491d27f99324b08a112d4d1fa1ceb9aa4013cbb2ce01",
-      "size": 2325784,
-      "from": "1.0.8",
+      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.10/RS-Desktop-Runner-Patch-1.0.9-to-1.0.10.exe",
+      "sha256": "39303f5adcb7ee60d14f4419ad3347cf98ec8de0efe09d33cb2e84ff73d04c74",
+      "size": 2336095,
+      "from": "1.0.9",
       "revert": {
-        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.9/RS-Desktop-Runner-Revert-1.0.9-to-1.0.8.exe",
-        "sha256": "e711dd1e615c4d2a0af103e64f7ecba2dabff98d510ca3740ea168e642016b0c",
-        "size": 2323269
+        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.10/RS-Desktop-Runner-Revert-1.0.10-to-1.0.9.exe",
+        "sha256": "5da81b2f107839e84829c2e08220c5a2f4a97b741a78bab3af5c3d0ae5659b5d",
+        "size": 2333570
       }
     }
   }
