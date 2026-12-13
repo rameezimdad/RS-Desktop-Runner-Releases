@@ -1,20 +1,20 @@
 {
   "stable": {
-    "version": "1.0.13",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.13/RS-Desktop-Runner-Setup-1.0.13.exe",
-    "sha256": "68ac1a95065954f7df3383aeb557c5419c1c46c38a80913aaea8627930830b06",
-    "size": 78904534,
-    "notes": "- Buy Unlimited without leaving the runner: a secure payment window opens right inside the app, with your machine code and your country's price (PKR in Pakistan, INR in India, USD everywhere else).\n- The plan turns on the moment the payment goes through, and the payment window closes by itself.\n- Prefer your browser (for Google Pay)? Use \"Pay in your browser instead\" on the Plans page.",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.13",
+    "version": "1.0.14",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.14/RS-Desktop-Runner-Setup-1.0.14.exe",
+    "sha256": "a3dbf2c3e5b2406de1593fad16ba9dd9bf5eefd78e12b4ce9609b3fbe6704796",
+    "size": 78887072,
+    "notes": "- The payment window now opens centred over the runner.\n- Machine code page: the licence key box fits small windows, and the folded menu stays tidy.",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.14",
     "patch": {
-      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.13/RS-Desktop-Runner-Patch-1.0.12-to-1.0.13.exe",
-      "sha256": "d9a43b1e7ed2aa75679c69ba985ea437f6605a9d8c7b3b8959467b00a8384a6f",
-      "size": 2345975,
-      "from": "1.0.12",
+      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.14/RS-Desktop-Runner-Patch-1.0.13-to-1.0.14.exe",
+      "sha256": "9ef854986249af3b16d2a1aa79a02adda77313fa129d16a5aae412e79486caca",
+      "size": 2315575,
+      "from": "1.0.13",
       "revert": {
-        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.13/RS-Desktop-Runner-Revert-1.0.13-to-1.0.12.exe",
-        "sha256": "c9a7a11b4b30abb0fd37e91fc30ef45b0d9d82e890eedb8d6a8dd480bc7a50dd",
-        "size": 2343648
+        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.14/RS-Desktop-Runner-Revert-1.0.14-to-1.0.13.exe",
+        "sha256": "a93a153db7694be6482763e3024e5aba39d9a7fac465d34ff7e786daf53f8b02",
+        "size": 2315520
       }
     }
   }
