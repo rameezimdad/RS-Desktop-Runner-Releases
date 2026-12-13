@@ -1,20 +1,20 @@
 {
   "stable": {
-    "version": "1.0.10",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.10/RS-Desktop-Runner-Setup-1.0.10.exe",
-    "sha256": "de8dd8a2980ee55d68471d53f9c2167a9e5ce2cc3bd390c57e47adb2d05f5f75",
-    "size": 78880833,
-    "notes": "## RS Desktop Runner 1.0.10\n\n- Settings \u203a Appearance: pick from 10 colour themes, a coloured sidebar, and a Reset to start fresh.\n- Add an app is clearer: your plan and apps in use, a drop area, the best choice for Apps Script, and quick links to the App Store and to WhatsApp.\n- App cards show how often an Apps Script app syncs on its own line, so it no longer gets cut on small windows.",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.10",
+    "version": "1.0.11",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.11/RS-Desktop-Runner-Setup-1.0.11.exe",
+    "sha256": "6a0d3be131641df908591bebeade531adc63f36105b1afc687ca4d14c44c538b",
+    "size": 78893942,
+    "notes": "- Each app now has App details: everything about the app on the left, and its Backups, Sync, Desktop & start, Printing and Update tabs on the right.\n- My Apps shows whether your backups are healthy, and a Needs attention list with a fix button for anything that needs a look.\n- Filter your apps by type (PHP or Google Sheets) and sort them by name or by last opened.\n- New in Settings: General (start with Windows), Storage (space used by each app, clear old logs) and Troubleshoot (restart the servers, check and repair the database).\n- Backups: choose how many to keep (7, 14 or 30), turn the daily backup on or off, or back up every app at once. Bigger text in Appearance.\n- The Unlimited plan is shown in your own currency: PKR in Pakistan, INR in India, USD elsewhere.",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.11",
     "patch": {
-      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.10/RS-Desktop-Runner-Patch-1.0.9-to-1.0.10.exe",
-      "sha256": "39303f5adcb7ee60d14f4419ad3347cf98ec8de0efe09d33cb2e84ff73d04c74",
-      "size": 2336095,
-      "from": "1.0.9",
+      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.11/RS-Desktop-Runner-Patch-1.0.10-to-1.0.11.exe",
+      "sha256": "44737ac804820da000e0b68fa9cac2a8a7feeaedf77331d832acce186a27bd21",
+      "size": 2342483,
+      "from": "1.0.10",
       "revert": {
-        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.10/RS-Desktop-Runner-Revert-1.0.10-to-1.0.9.exe",
-        "sha256": "5da81b2f107839e84829c2e08220c5a2f4a97b741a78bab3af5c3d0ae5659b5d",
-        "size": 2333570
+        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.11/RS-Desktop-Runner-Revert-1.0.11-to-1.0.10.exe",
+        "sha256": "206e3455e284dcff5684dd2663016dd1457e0404d7d9f34b597cb8a63cd78905",
+        "size": 2333983
       }
     }
   }
