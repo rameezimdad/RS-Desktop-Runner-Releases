@@ -1,20 +1,20 @@
 {
   "stable": {
-    "version": "1.0.8",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.8/RS-Desktop-Runner-Setup-1.0.8.exe",
-    "sha256": "5b3e86f759a251540552e1ffb0df181ab9686dc0e418e3042c45ced989ecea5a",
-    "size": 78878454,
-    "notes": "## RS Desktop Runner 1.0.8\n\n- A ZIP that is not a Rameez Scripts app now says so clearly, with a button to contact us on WhatsApp so we can modify it for you.",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.8",
+    "version": "1.0.9",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.9/RS-Desktop-Runner-Setup-1.0.9.exe",
+    "sha256": "9d3b92b13f096e286d31643f8e6c5922dc55ce944aa5e113592c7da20626426c",
+    "size": 78878447,
+    "notes": "## RS Desktop Runner 1.0.9\n\n- Apps Script apps now install only when they were converted by Rameez Scripts. Your own changes to a converted app keep working.\n- An app that was not converted by us shows a WhatsApp button so we can convert it for you.\n- Adding an Apps Script app by its files now takes the whole app folder, including its app.dat file.",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.9",
     "patch": {
-      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.8/RS-Desktop-Runner-Patch-1.0.7-to-1.0.8.exe",
-      "sha256": "d5ed1529568ebfca0dc029cdbb1c3836a9b3eed5d25003734d0da76ba24d2607",
-      "size": 2323281,
-      "from": "1.0.7",
+      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.9/RS-Desktop-Runner-Patch-1.0.8-to-1.0.9.exe",
+      "sha256": "05eac8603c270a7597d0491d27f99324b08a112d4d1fa1ceb9aa4013cbb2ce01",
+      "size": 2325784,
+      "from": "1.0.8",
       "revert": {
-        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.8/RS-Desktop-Runner-Revert-1.0.8-to-1.0.7.exe",
-        "sha256": "3157ce214b428aab1da29aa9936d6c2669042a162e4db915ad1dc15454ed761d",
-        "size": 2323106
+        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.9/RS-Desktop-Runner-Revert-1.0.9-to-1.0.8.exe",
+        "sha256": "e711dd1e615c4d2a0af103e64f7ecba2dabff98d510ca3740ea168e642016b0c",
+        "size": 2323269
       }
     }
   }
