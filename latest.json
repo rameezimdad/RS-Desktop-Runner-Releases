@@ -1,20 +1,20 @@
 {
   "stable": {
-    "version": "1.0.7",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.7/RS-Desktop-Runner-Setup-1.0.7.exe",
-    "sha256": "7813b87a0c901721eaabf82a923c7d98087bfc5b85d568cae6b1c11b7b5a3493",
-    "size": 78882552,
-    "notes": "## RS Desktop Runner 1.0.7\n\n- Online / offline status now changes within seconds: at once when Wi-Fi or the cable changes, and a lost internet is noticed within 5 to 10 seconds\n- Apps Script apps start syncing the moment the internet is back\n- Apps set to \"Only on Sync now\" no longer sync by themselves when the internet comes back",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.7",
+    "version": "1.0.8",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.8/RS-Desktop-Runner-Setup-1.0.8.exe",
+    "sha256": "5b3e86f759a251540552e1ffb0df181ab9686dc0e418e3042c45ced989ecea5a",
+    "size": 78878454,
+    "notes": "## RS Desktop Runner 1.0.8\n\n- A ZIP that is not a Rameez Scripts app now says so clearly, with a button to contact us on WhatsApp so we can modify it for you.",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.8",
     "patch": {
-      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.7/RS-Desktop-Runner-Patch-1.0.6-to-1.0.7.exe",
-      "sha256": "33c27d9bf43f46de7ff4ffd56560d11c3fe73aac6a69398b506501d6dd105a43",
-      "size": 2299225,
-      "from": "1.0.6",
+      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.8/RS-Desktop-Runner-Patch-1.0.7-to-1.0.8.exe",
+      "sha256": "d5ed1529568ebfca0dc029cdbb1c3836a9b3eed5d25003734d0da76ba24d2607",
+      "size": 2323281,
+      "from": "1.0.7",
       "revert": {
-        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.7/RS-Desktop-Runner-Revert-1.0.7-to-1.0.6.exe",
-        "sha256": "d6d391263d5694e7fe77808cb0c550589aa524aab22c21b5a4ed5d7e54d3fac5",
-        "size": 2298220
+        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.8/RS-Desktop-Runner-Revert-1.0.8-to-1.0.7.exe",
+        "sha256": "3157ce214b428aab1da29aa9936d6c2669042a162e4db915ad1dc15454ed761d",
+        "size": 2323106
       }
     }
   }
