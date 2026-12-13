@@ -1,20 +1,20 @@
 {
   "stable": {
-    "version": "1.0.15",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.15/RS-Desktop-Runner-Setup-1.0.15.exe",
-    "sha256": "27aca6af0d5cf104fb0803fb085b074bf38669a0b99c67afc1da63b9d0599474",
-    "size": 78896978,
-    "notes": "- Plans & Licence now shows this PC's machine code at the top, with Copy and Send on WhatsApp, and \"Activate with a key\" right below it.\n- The separate Machine code page is gone from the menu. The code and its Copy button stay at the bottom of the sidebar.\n- If your licence is removed or cancelled, the runner notices within about 2 minutes (or at once when you press Check my plan). It tells you plainly, for example \"Licence key not found\", and switches to the Free plan. Your apps and data stay safe.\n- The machine code at the bottom of the sidebar now shows in full.",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.15",
+    "version": "1.0.16",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.16/RS-Desktop-Runner-Setup-1.0.16.exe",
+    "sha256": "b5b188fbd08509aadd902cf90e8dc883a160b114d3fbdb2476340e35ab0b3d44",
+    "size": 78895478,
+    "notes": "## What's new in 1.0.16\n\n- **Plans & Licence is simpler.** One \"This PC\" card shows your machine code with Copy and WhatsApp buttons, and the licence key box right under it. Below it: your plan, and one Unlimited card if you want to upgrade.\n- **Help is simpler.** One big WhatsApp button, then common questions and support.\n- **About page removed.** Version and updates stay on the Help page.\n- **Appearance settings use the full width.**\n- **Payment window:** Raast for Pakistan, Apple Pay opens on top, and all payment buttons look the same.",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.16",
     "patch": {
-      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.15/RS-Desktop-Runner-Patch-1.0.14-to-1.0.15.exe",
-      "sha256": "832d25b1a214273c493f36072599c05fa37eebabc1ffbde1472c2de679cebd00",
-      "size": 2346551,
-      "from": "1.0.14",
+      "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.16/RS-Desktop-Runner-Patch-1.0.15-to-1.0.16.exe",
+      "sha256": "0a6be7abde621a7cd87c22792afb6ff6627eaede42f7174fcd8baf162a68a920",
+      "size": 2345645,
+      "from": "1.0.15",
       "revert": {
-        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.15/RS-Desktop-Runner-Revert-1.0.15-to-1.0.14.exe",
-        "sha256": "94d602522cfe64771339fd0cd9c58ab28680cf608d2e448166a788463613190d",
-        "size": 2346013
+        "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.16/RS-Desktop-Runner-Revert-1.0.16-to-1.0.15.exe",
+        "sha256": "1d1eb32196fe9ddf7c63756915d6014ed6385d5c01b6f88b9d005b226d624d81",
+        "size": 2346552
       }
     }
   }
