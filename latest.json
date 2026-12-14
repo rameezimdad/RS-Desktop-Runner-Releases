@@ -1,10 +1,10 @@
 {
   "stable": {
-    "version": "1.0.18",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.18/RS-Desktop-Runner-Setup-1.0.18.exe",
-    "sha256": "4d3af4a640ccbc0237e18c80488b8e9f64239698e26680a9354b7d6fb9d563ab",
-    "size": 78921134,
-    "notes": "## RS Desktop Runner 1.0.18\n\n- Add demo data while installing a PHP app: one switch on the install page fills the app with sample records so you can try every page (off by default, for apps that ship demo data)\n- Simpler sidebar: one panel that folds to icons or hides completely, dark mode next to Online\n- App Store: Buy now on every app opens the checkout in your browser, and a refresh button checks which apps are newly ready for the desktop",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.18"
+    "version": "1.0.19",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.19/RS-Desktop-Runner-Setup-1.0.19.exe",
+    "sha256": "494fa322b7b7289ef843a9aa8886bd43780101f2ee5c52c7af141abbe6422a50",
+    "size": 78929050,
+    "notes": "## RS Desktop Runner 1.0.19\n\n- Apps Script apps: your saves now reach Google in about 3 seconds when you are online (no wait for the next sync)\n- App Store opens inside the Runner with its own look\n- New Plans page and a separate Licence page\n- Add an app is now a full page with live install progress\n- Wi-Fi sharing: open a PHP app from phones and other PCs on the same network (Unlimited plan)\n- Refresh button on the test copy",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.19"
   }
 }
