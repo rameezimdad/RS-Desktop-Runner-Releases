@@ -1,10 +1,10 @@
 {
   "stable": {
-    "version": "1.0.19",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.19/RS-Desktop-Runner-Setup-1.0.19.exe",
-    "sha256": "494fa322b7b7289ef843a9aa8886bd43780101f2ee5c52c7af141abbe6422a50",
-    "size": 78929050,
-    "notes": "## RS Desktop Runner 1.0.19\n\n- Apps Script apps: your saves now reach Google in about 3 seconds when you are online (no wait for the next sync)\n- App Store opens inside the Runner with its own look\n- New Plans page and a separate Licence page\n- Add an app is now a full page with live install progress\n- Wi-Fi sharing: open a PHP app from phones and other PCs on the same network (Unlimited plan)\n- Refresh button on the test copy",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.19"
+    "version": "1.0.20",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.20/RS-Desktop-Runner-Setup-1.0.20.exe",
+    "sha256": "fa5de954da202bdf2cf65d16b12136cc74786909d18de9c4c74cab54cf1ccb24",
+    "size": 102993405,
+    "notes": "## RS Desktop Runner 1.0.20\n\n- Installing an Apps Script app: if Google does not answer, the Runner tries again by itself, 4 times\n- If it still does not connect, you see the real reason and the steps to fix it, right on the install page\n- 350+ common libraries, icon sets and 59 font families are now inside the Runner, so apps open offline the first time too\n- Apps Script apps: more sheet functions, ZIP files, XML and the Sheets API\n- Works with the Windows proxy and with antivirus programs that check secure connections\n- PHP apps: SQLite, SOAP and more PHP extensions are on",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.20"
   }
 }
