@@ -26,12 +26,9 @@ Install the runner once, then add your app. It sets up the web server and the da
 
 The installer adds the Microsoft Visual C++ runtime and Microsoft Edge WebView2 if they are missing.
 
-## Plans
+## Price
 
-- **Free:** 1 app
-- **Unlimited:** as many apps as you need, **$2.99 one time**, yours for life
-
-Buy from **Get Unlimited** inside the runner. It turns on by itself after the payment.
+Free. Add as many apps as you want, on as many PCs as you want, with every feature on. There is no licence key and no payment in the runner. The apps you run in it come from https://rameezscripts.com (some are free, some are paid).
 
 Is your app older than the runner? Message us on WhatsApp and we make it work.
 
