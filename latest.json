@@ -1,10 +1,10 @@
 {
   "stable": {
-    "version": "1.0.21",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.21/RS-Desktop-Runner-Setup-1.0.21.exe",
-    "sha256": "133962085f5ed9a4ecd745d54c576cb2fedbfaadeb2ede3317495b9d66bce492",
-    "size": 102982015,
-    "notes": "## RS Desktop Runner 1.0.21\n\n- The Runner is free: add as many apps as you want, on as many PCs as you want\n- Every feature is on for everyone, Wi-Fi sharing included\n- No plans, no licence key and no payment inside the Runner any more\n- If you bought Unlimited before, your apps and data stay exactly as they are",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.21"
+    "version": "1.0.22",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.22/RS-Desktop-Runner-Setup-1.0.22.exe",
+    "sha256": "4425b5b8452007251990a23f895b266635a5bee0712f338ab7e2cb014246c21c",
+    "size": 103008443,
+    "notes": "## RS Desktop Runner 1.0.22\n\n- Apps Script apps: a save now writes only the rows that changed, so large apps feel lighter\n- Sync is steadier: a try that failed comes back by itself in 30 seconds, and a PC clock that is a few minutes wrong no longer stops it\n- One row or file that Google refuses no longer holds back the rest of the sync\n- Your app list and settings file are now written safely, so a power cut cannot leave them empty\n- Apps open without the window freezing, and a minimised window gives its spare memory back to Windows\n- New switch in Settings, Speed: Fewer animations, on by itself on PCs with 4 GB of memory or less\n- Help and Settings open faster on hard disks\n- The home screen comes up first, then the servers of the apps you used this week get ready",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.22"
   }
 }
