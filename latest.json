@@ -1,10 +1,10 @@
 {
   "stable": {
-    "version": "1.0.22",
-    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.22/RS-Desktop-Runner-Setup-1.0.22.exe",
-    "sha256": "4425b5b8452007251990a23f895b266635a5bee0712f338ab7e2cb014246c21c",
-    "size": 103008443,
-    "notes": "## RS Desktop Runner 1.0.22\n\n- Apps Script apps: a save now writes only the rows that changed, so large apps feel lighter\n- Sync is steadier: a try that failed comes back by itself in 30 seconds, and a PC clock that is a few minutes wrong no longer stops it\n- One row or file that Google refuses no longer holds back the rest of the sync\n- Your app list and settings file are now written safely, so a power cut cannot leave them empty\n- Apps open without the window freezing, and a minimised window gives its spare memory back to Windows\n- New switch in Settings, Speed: Fewer animations, on by itself on PCs with 4 GB of memory or less\n- Help and Settings open faster on hard disks\n- The home screen comes up first, then the servers of the apps you used this week get ready",
-    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.22"
+    "version": "1.0.23",
+    "url": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/download/v1.0.23/RS-Desktop-Runner-Setup-1.0.23.exe",
+    "sha256": "5bfd8833464b4b759921e320acfee262aa5ac4f0f89bc2c3236911f1c4d943e3",
+    "size": 103017807,
+    "notes": "## RS Desktop Runner 1.0.23\n\n- Apps Script apps with long sheets save faster: a save now looks only at the rows it changed\n- A long sheet that changed online comes down in small parts, not the whole sheet again\n- Apps that call other web services answer faster\n- On slower PCs the servers stay ready a little longer, so opening an app again is quicker\n- Backups are made faster, and the daily backup no longer slows your work\n- Sync is safer: a PC clock that was just set right syncs at once, and records that share one id are left untouched",
+    "page": "https://github.com/rameezimdad/RS-Desktop-Runner-Releases/releases/tag/v1.0.23"
   }
 }
